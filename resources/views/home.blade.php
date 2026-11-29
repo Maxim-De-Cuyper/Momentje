@@ -204,7 +204,7 @@
 
 
     <!-- ZO WERKT MOMENTJE SECTION (#zo-werkt-momentje) - Soft Warm Cream Background -->
-    <section id="zo-werkt-momentje" class="py-16 md:py-24 bg-cream border-b border-blush/40">
+    <section id="zo-werkt-momentje" class="py-16 md:py-24 border-b border-slate-200 bg-white">
         <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
 
             <!-- Section header -->
@@ -427,13 +427,14 @@
     </section>
 
     <!-- CADEAU & FAMILIEKEUZE SECTION (#cadeau) - Pure White Background, 2-Column Layout -->
-    <section id="cadeau" class="py-16 md:py-24 bg-white border-b border-slate-200">
+    <section id="cadeau" class="py-16 md:py-24 bg-cream border-b border-blush/40">
         <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="grid grid-cols-1 md:grid-cols-12 gap-8 items-stretch">
 
                 <!-- Left Column (6 cols): Het mooiste cadeau mini-form -->
                 <div
-                    class="md:col-span-6 bg-cream border-2 border-blush rounded-3xl p-5 sm:p-8 shadow-sm flex flex-col justify-between space-y-6">
+                    class=" md:col-span-6 bg-white border-2 border-navy rounded-3xl p-5 sm:p-8 shadow-sm flex
+                    flex-col justify-between space-y-6">
                     <div class="space-y-4">
                         <h2 class="font-serif font-bold text-2xl md:text-3xl text-navy">
                             Het mooiste <span class="text-terracotta">cadeau</span>
@@ -467,7 +468,7 @@
     <!-- INSPIRATIE & IK WIL IETS DOEN SECTION -->
     <section
         id="inspiratie"
-        class="border-b border-blush/40 bg-cream py-16 md:py-24"
+        class="border-b border-slate-200 bg-white py-16 md:py-24"
     >
         <div class="mx-auto max-w-7xl space-y-12 px-4 sm:px-6 lg:px-8">
 
@@ -483,7 +484,8 @@
                     class="font-serif text-3xl font-bold leading-snug
                        text-navy md:text-4xl"
                 >
-                    Wanneer nam je voor het laatst even tijd om samen te zijn met je familie?
+                    Wanneer nam je voor het laatst even tijd om <span class="text-terracotta">samen</span> te zijn met
+                    je familie?
                 </h2>
 
                 <div class="space-y-3 font-medium text-black">
@@ -631,7 +633,7 @@
 
     <section
         id="verhalen"
-        class="border-b border-slate-200 bg-white py-16 md:py-24"
+        class="border-b bg-cream border-b border-blush/40 py-16 md:py-24"
     >
         <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
 

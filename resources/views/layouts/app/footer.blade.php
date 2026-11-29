@@ -35,8 +35,28 @@
             <div class="space-y-1 text-xs text-cream/80 md:text-right">
                 <p>
                     <strong class="text-white">Teamleden:</strong>
-                    Veerle Boeckx, Jef Coppens, Maxim De Cuyper
-                    &amp; Ifra Raja Liaqat
+
+                    <a href="https://www.linkedin.com/in/veerle-boeckx/" target="_blank" rel="noopener noreferrer"
+                       class="hover:underline">
+                        Veerle Boeckx
+                    </a>,
+
+                    <a href="https://www.linkedin.com/in/jefcoppens/" target="_blank" rel="noopener noreferrer"
+                       class="hover:underline">
+                        Jef Coppens
+                    </a>,
+
+                    <a href="https://www.linkedin.com/in/maxim-de-cuyper/" target="_blank" rel="noopener noreferrer"
+                       class="hover:underline">
+                        Maxim De Cuyper
+                    </a>
+
+                    &amp;
+
+                    <a href="https://www.linkedin.com/in/ifra-raja-liaqat/" target="_blank" rel="noopener noreferrer"
+                       class="hover:underline">
+                        Ifra Raja Liaqat
+                    </a>
                 </p>
 
                 <p>Ondernemerschap &amp; MVP-Validatie</p>
