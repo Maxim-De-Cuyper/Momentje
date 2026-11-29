@@ -16,14 +16,6 @@
                 (Veerle, Jef, Maxim &amp; Ifra)
             </span>
         </span>
-
-        <button
-            type="button"
-            @click="docentOpen = true"
-            class="underline transition-colors hover:text-blush"
-        >
-            Bekijk verantwoording &amp; analyse
-        </button>
     </div>
 </div>
 
@@ -120,13 +112,6 @@
             >
                 Verhalen
             </a>
-
-            <a
-                href="#flyer"
-                class="transition-colors hover:text-terracotta"
-            >
-                Infoflyer
-            </a>
         </nav>
 
         {{-- Desktop button --}}
@@ -138,7 +123,7 @@
                 class="!border-terracotta !bg-terracotta !text-white
                        hover:!bg-[#a04e30]"
             >
-                Vul de kort enquête in (2 min)
+                Vul de enquête in (2 min)
             </flux:button>
         </div>
 
@@ -157,7 +142,7 @@
                 >
                     <flux:menu.item
                         href="#hoe-het-werkt"
-                        cclass="!text-navy
+                        class="!text-navy
            hover:!bg-blush/40
            focus:!bg-blush/40 focus:!text-navy
            active:!bg-blush active:!text-navy"
@@ -203,16 +188,6 @@
            active:!bg-blush active:!text-navy"
                     >
                         Verhalen
-                    </flux:menu.item>
-
-                    <flux:menu.item
-                        href="#flyer"
-                        class="!text-navy
-           hover:!bg-blush/40
-           focus:!bg-blush/40 focus:!text-navy
-           active:!bg-blush active:!text-navy"
-                    >
-                        Infoflyer
                     </flux:menu.item>
 
                     <flux:menu.item

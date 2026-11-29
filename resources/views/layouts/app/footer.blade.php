@@ -10,10 +10,14 @@
             <a href="#over" class="flex items-center gap-3">
                 <div
                     class="flex h-11 w-11 shrink-0 items-center justify-center
-                           rounded-xl bg-terracotta font-serif text-xl
+                           rounded-xl  font-serif text-xl
                            font-bold text-white shadow-sm"
                 >
-                    M
+                    <img
+                        src="{{ asset('lemniscaat - Blauw.svg') }}"
+                        alt=""
+                        class="h-full w-full object-contain brightness-0 invert-100"
+                    >
                 </div>
 
                 <div class="text-left">
@@ -68,14 +72,6 @@
                 <a href="#enquete" class="transition-colors hover:text-blush">
                     Enquête
                 </a>
-
-                <button
-                    type="button"
-                    @click="docentOpen = true"
-                    class="text-blush underline transition-colors hover:text-white"
-                >
-                    Docent / Examen info
-                </button>
             </nav>
         </div>
     </div>

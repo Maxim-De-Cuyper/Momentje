@@ -16,8 +16,8 @@
 
     <div class="flex flex-col items-center gap-4">
         <span
-            class="rounded-full bg-cream px-3 py-1
-                   text-xs font-bold uppercase tracking-widest text-earth"
+            class="rounded-full px-3 py-1
+                   text-xs font-bold uppercase tracking-widest text-earth self-start mb-4"
         >
             Een vraag voor jullie
         </span>
@@ -38,9 +38,10 @@
             </p>
         @endif
 
-        <flux:icon
-            name="sparkles"
-            class="size-5 !text-blush"
-        />
+        <img
+            src="{{ asset('lemniscaat - Blauw.svg') }}"
+            alt=""
+            class="w-12 h-fit object-contain"
+        >
     </div>
 </div>

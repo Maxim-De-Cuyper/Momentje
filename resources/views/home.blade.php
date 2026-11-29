@@ -72,11 +72,6 @@
 
                 <!-- Text -->
                 <div class="lg:col-span-7">
-                <span
-                    class="inline-flex items-center rounded-full bg-terracotta/10 px-4 py-2 text-sm font-semibold text-terracotta"
-                >
-                    Samen momenten maken
-                </span>
 
                     <h1
                         class="mt-6 max-w-2xl font-serif text-4xl font-bold leading-tight tracking-tight text-navy sm:text-5xl lg:text-6xl"
@@ -90,17 +85,7 @@
                         wat jullie beleven in een filmpje of een boek.
                     </p>
 
-                    <!-- Actions -->
-                    <div class="mt-8 flex flex-col gap-4 sm:flex-row sm:items-center">
-                        <a
-                            target="_blank"
-                            href="https://docs.google.com/forms/d/e/1FAIpQLSflgutX3mfpjDEMjsIbI8GvCd1Gg6RYnjKs344kQETwUSo9Lg/viewform"
-                            class="inline-flex items-center justify-center rounded-2xl bg-terracotta px-7 py-4 text-center font-bold text-white shadow-md transition hover:bg-[#a04e30] hover:shadow-lg focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-terracotta"
-                        >
-                            Vul de korte enquête in
-                            <span class="ml-2 font-normal text-white/85">(2 min)</span>
-                        </a>
-                    </div>
+                    
                 </div>
 
                 <!-- Illustration -->
@@ -111,7 +96,7 @@
                         <img
                             src="{{ asset('lemniscaat_-_Momentje_blauw.svg') }}"
                             alt=""
-                            class="h-auto w-full max-w-sm object-contain"
+                            class="h-full w-auto max-w-sm object-contain"
                         >
                     </div>
                 </div>
@@ -488,13 +473,7 @@
                    border-navy/20 bg-white p-8 text-left text-lg
                    leading-relaxed text-black shadow-sm sm:p-12"
             >
-            <span
-                class="inline-block rounded-full border border-blush bg-cream
-                       px-4 py-1.5 text-xs font-extrabold uppercase
-                       tracking-widest text-earth"
-            >
-                Even stilstaan
-            </span>
+
 
                 <h2
                     class="font-serif text-3xl font-bold leading-snug
@@ -555,7 +534,7 @@
                         class="text-xs font-extrabold uppercase
                                tracking-widest text-earth"
                     >
-                        Samen op pad &amp; bezig zijn
+                        Samen op pad &amp; bezig zijn (voorbeelden)
                     </span>
 
                         <h3 class="mt-1 font-serif text-2xl font-bold text-navy md:text-3xl">
@@ -666,7 +645,7 @@
                        px-4 py-1.5 text-xs font-extrabold uppercase
                        tracking-widest text-earth"
             >
-                Gespreksstarters
+                Gespreksstarters (voorbeelden)
             </span>
 
                 <h2 class="font-serif text-3xl font-bold text-navy md:text-4xl">
