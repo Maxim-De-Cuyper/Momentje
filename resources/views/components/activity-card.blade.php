@@ -62,20 +62,6 @@
             </p>
         </div>
 
-        <button
-            type="button"
-            data-title="{{ $title }}"
-            data-description="{{ $description }}"
-            @click="sendIdea($el.dataset.title, $el.dataset.description)"
-            :tabindex="offset === 0 ? 0 : -1"
-            class="flex w-full items-center justify-center gap-2 rounded-xl
-                   border-2 border-terracotta/50 bg-cream px-3 py-2.5
-                   text-sm font-bold text-navy transition-colors
-                   hover:border-terracotta hover:bg-terracotta
-                   hover:text-white"
-        >
-            <span aria-hidden="true"><flux:icon.envelope/></span>
-            <span>Stuur me dit idee via mail</span>
-        </button>
+
     </flux:card>
 </div>

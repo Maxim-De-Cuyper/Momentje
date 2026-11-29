@@ -132,11 +132,13 @@
         {{-- Desktop button --}}
         <div class="hidden shrink-0 xl:block">
             <flux:button
-                href="#aanmelden"
+                target="_blank"
+                href="https://docs.google.com/forms/d/e/1FAIpQLSflgutX3mfpjDEMjsIbI8GvCd1Gg6RYnjKs344kQETwUSo9Lg/viewform"
+
                 class="!border-terracotta !bg-terracotta !text-white
                        hover:!bg-[#a04e30]"
             >
-                Blijf op de hoogte
+                Vul de kort enquête in (2 min)
             </flux:button>
         </div>
 

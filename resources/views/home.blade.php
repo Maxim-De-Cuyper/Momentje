@@ -66,92 +66,53 @@
 
 
     <!-- HERO SECTION (#over) - Pure White Background, Pure Black Body Text -->
-    <section id="over" class="py-12 md:py-20 bg-white border-b border-slate-200">
-        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+    <section id="over" class="border-b border-slate-200 bg-white py-16 md:py-24">
+        <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+            <div class="grid items-center gap-12 lg:grid-cols-12 lg:gap-16">
 
-                <!-- Left Column: Hero Text -->
-                <div class="lg:col-span-7 space-y-6 text-left">
-                    <h1 class="font-serif text-3xl sm:text-4xl md:text-5xl font-bold text-navy"
-                        style="line-height: 1.4;">
-                        Een strikje rond jullie <span class="text-terracotta">herinneringen</span>.
+                <!-- Text -->
+                <div class="lg:col-span-7">
+                <span
+                    class="inline-flex items-center rounded-full bg-terracotta/10 px-4 py-2 text-sm font-semibold text-terracotta"
+                >
+                    Samen momenten maken
+                </span>
+
+                    <h1
+                        class="mt-6 max-w-2xl font-serif text-4xl font-bold leading-tight tracking-tight text-navy sm:text-5xl lg:text-6xl"
+                    >
+                        Een strikje rond jullie
+                        <span class="text-terracotta">herinneringen</span>.
                     </h1>
 
-                    <p class="text-lg md:text-xl text-black leading-relaxed">
-                        Vind iets fijns om samen te doen, ontdek elkaars verhalen en bewaar wat jullie beleven in
-                        een filmpje of een boek.
+                    <p class="mt-6 max-w-xl text-lg leading-relaxed text-slate-600 md:text-xl">
+                        Vind iets fijns om samen te doen, ontdek elkaars verhalen en bewaar
+                        wat jullie beleven in een filmpje of een boek.
                     </p>
 
-                    <!-- Solid Accessible Action Buttons -->
-                    <div class="pt-4 flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
-                        <a href="#enquete"
-                           class="bg-terracotta hover:bg-[#a04e30] text-white px-8 py-4 rounded-2xl font-bold text-lg text-center shadow-md transition-all hover:shadow-lg">
-                            Vul de korte enquête in (2 min)
-                        </a>
-                        <a href="#aanmelden"
-                           class="bg-navy hover:bg-[#1a273b] text-white px-8 py-4 rounded-2xl font-bold text-lg text-center shadow-md transition-all hover:shadow-lg">
-                            Blijf op de hoogte
+                    <!-- Actions -->
+                    <div class="mt-8 flex flex-col gap-4 sm:flex-row sm:items-center">
+                        <a
+                            target="_blank"
+                            href="https://docs.google.com/forms/d/e/1FAIpQLSflgutX3mfpjDEMjsIbI8GvCd1Gg6RYnjKs344kQETwUSo9Lg/viewform"
+                            class="inline-flex items-center justify-center rounded-2xl bg-terracotta px-7 py-4 text-center font-bold text-white shadow-md transition hover:bg-[#a04e30] hover:shadow-lg focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-terracotta"
+                        >
+                            Vul de korte enquête in
+                            <span class="ml-2 font-normal text-white/85">(2 min)</span>
                         </a>
                     </div>
                 </div>
 
-                <!-- Right Column: Interactive Sample Question Box -->
+                <!-- Illustration -->
                 <div class="lg:col-span-5">
-                    <div class="bg-cream border-2 border-blush rounded-3xl p-6 sm:p-8 shadow-md space-y-6">
-
-                        <div class="border-b-2 border-blush/60 pb-4 flex flex-wrap gap-2 items-center justify-between">
-                            <span class="font-serif font-bold text-navy text-lg">Voorbeeld in de app</span>
-                            <span
-                                class="bg-white border border-terracotta text-terracotta font-bold text-xs px-3 py-1 rounded-full">Gespreksstarter</span>
-                        </div>
-
-                        <!-- Interactive Sample Question Card -->
-                        <div
-                            x-data="{
-        questionIndex: 0,
-        questions: [
-            'Wat is je allermooiste jeugdherinnering uit de vakanties vroeger?',
-            'Hoe hebben opa en oma elkaar voor het eerst ontmoet?',
-            'Welk feestje in de familie zal je echt nooit meer vergeten?',
-            'Welke raad over het leven zou je graag aan je (klein)kinderen meegeven?',
-            'Wat was je allereerste job en wat kocht je met je eerste loon?'
-        ]
-    }"
-                            class="bg-white border-2 border-terracotta rounded-2xl p-6 space-y-4 shadow-xs"
+                    <div
+                        class="flex min-h-64 items-center justify-center overflow-hidden rounded-[2rem] bg-[#f5f2ee] p-8 sm:min-h-80 sm:p-12"
+                    >
+                        <img
+                            src="{{ asset('lemniscaat_-_Momentje_blauw.svg') }}"
+                            alt=""
+                            class="h-auto w-full max-w-sm object-contain"
                         >
-                            <div class="flex items-center text-xs font-extrabold uppercase tracking-wider text-earth">
-                                <flux:icon.light-bulb variant="micro"/>
-                                Vraag van de dag
-                            </div>
-
-                            <p
-                                x-text="questions[questionIndex]"
-                                class="font-serif italic font-semibold text-black text-xl sm:text-2xl leading-snug"
-                                wire:navigate
-                            ></p>
-
-                            <div class="pt-2">
-                                <button
-                                    type="button"
-                                    @click="questionIndex = (questionIndex + 1) % questions.length"
-                                    class="inline-flex items-center gap-2 rounded-xl bg-earth
-                                    px-5 py-3 text-base font-bold text-white shadow-sm
-                                    transition-colors hover:bg-[#6c4339]"
-                                >
-                                    <flux:icon name="arrows-right-left" class="size-5"/>
-                                    Volgende vraag
-                                </button>
-                            </div>
-                        </div>
-
-                        <!-- Centered Enquête CTA Button directly on Cream Card -->
-                        <div class="flex justify-center pt-1">
-                            <a href="https://forms.gle/momentje-enquete" target="_blank" rel="noopener noreferrer"
-                               class="inline-flex items-center justify-center gap-3 bg-terracotta hover:bg-[#a04e30] text-white py-4 px-5 sm:px-10 rounded-2xl font-bold text-base sm:text-xl shadow-md transition-all hover:shadow-lg">
-                                Naar de enquête
-                                <span>➔</span>
-                            </a>
-                        </div>
                     </div>
                 </div>
 
@@ -214,11 +175,6 @@
         <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="bg-white border-2 border-navy rounded-3xl p-5 sm:p-12 shadow-lg text-center space-y-6">
 
-                    <span
-                        class="text-xs font-extrabold uppercase tracking-widest text-earth bg-cream px-4 py-1.5 rounded-full border border-blush inline-block">
-                        Uw mening telt
-                    </span>
-
                 <h2 class="font-serif text-3xl md:text-4xl font-bold text-navy">
                     Welke leuke <span class="text-terracotta">momentjes</span> wil jij beleven?
                 </h2>
@@ -228,7 +184,9 @@
                 </p>
 
                 <div class="pt-4">
-                    <a href="https://forms.gle/momentje-enquete" target="_blank" rel="noopener noreferrer"
+                    <a target="_blank"
+                       href="https://docs.google.com/forms/d/e/1FAIpQLSflgutX3mfpjDEMjsIbI8GvCd1Gg6RYnjKs344kQETwUSo9Lg/viewform"
+                       rel="noopener noreferrer"
                        class="inline-flex items-center justify-center gap-3 bg-terracotta hover:bg-[#a04e30] text-white py-4 px-5 sm:px-10 rounded-2xl font-bold text-base sm:text-xl shadow-md transition-all hover:shadow-lg">
                         Naar de enquête
                         <span>➔</span>
@@ -427,69 +385,11 @@
                         <div
                             class="bg-white p-3 pb-6 rounded-xl shadow-md border border-blush/80 transform -rotate-1 space-y-3">
 
-                            <div
-                                class="aspect-4/3 w-full rounded-lg bg-cream overflow-hidden border border-blush/50 flex items-center justify-center">
-
-                                <svg
-                                    viewBox="0 0 320 240"
-                                    class="w-full h-full"
-                                    role="img"
-                                    aria-label="Illustratie van een gezellig koffiemomentje met muziek en familie"
-                                >
-                                    <rect width="320" height="240" fill="#FBF3EF"/>
-
-                                    <!-- Window -->
-                                    <rect x="28" y="24" width="90" height="105" rx="10" fill="#FFFFFF" stroke="#D2B7B1"
-                                          stroke-width="3"/>
-                                    <line x1="73" y1="24" x2="73" y2="129" stroke="#D2B7B1" stroke-width="2.5"/>
-                                    <line x1="28" y1="76" x2="118" y2="76" stroke="#D2B7B1" stroke-width="2.5"/>
-                                    <circle cx="94" cy="48" r="12" fill="#B85D3B" opacity="0.25"/>
-
-                                    <!-- Music notes -->
-                                    <g fill="#B85D3B">
-                                        <circle cx="178" cy="58" r="5"/>
-                                        <path d="M182 58V34l14-4v24" fill="none" stroke="#B85D3B" stroke-width="2.5"
-                                              stroke-linecap="round"/>
-                                        <circle cx="192" cy="54" r="5"/>
-                                    </g>
-
-                                    <g fill="#263650">
-                                        <circle cx="236" cy="44" r="4.5"/>
-                                        <path d="M240 44V24" stroke="#263650" stroke-width="2.5"
-                                              stroke-linecap="round"/>
-                                        <path d="M240 24c6 2 8 6 8 10" fill="none" stroke="#263650" stroke-width="2.5"
-                                              stroke-linecap="round"/>
-                                    </g>
-
-                                    <!-- Grandmother -->
-                                    <circle cx="115" cy="112" r="22" fill="#D2B7B1"/>
-                                    <circle cx="115" cy="92" r="11" fill="#845448"/>
-                                    <path d="M80 176c0-22 16-36 35-36s35 14 35 36" fill="#263650"/>
-
-                                    <!-- Family member -->
-                                    <circle cx="205" cy="108" r="22" fill="#D2B7B1"/>
-                                    <path d="M184 102c4-15 38-15 42 0" fill="#845448"/>
-                                    <path d="M168 176c0-24 17-38 37-38s37 14 37 38" fill="#B85D3B"/>
-
-                                    <!-- Heart -->
-                                    <path d="M160 112c-4-6-12-6-15 0-3 6 4 12 15 20 11-8 18-14 15-20-3-6-11-6-15 0z"
-                                          fill="#B85D3B"/>
-
-                                    <!-- Table -->
-                                    <rect x="45" y="174" width="230" height="12" rx="6" fill="#845448"/>
-                                    <rect x="70" y="186" width="12" height="40" fill="#845448"/>
-                                    <rect x="238" y="186" width="12" height="40" fill="#845448"/>
-
-                                    <!-- Cups and cake -->
-                                    <rect x="112" y="158" width="18" height="16" rx="3" fill="#FFFFFF" stroke="#263650"
-                                          stroke-width="2"/>
-                                    <rect x="190" y="158" width="18" height="16" rx="3" fill="#FFFFFF" stroke="#263650"
-                                          stroke-width="2"/>
-                                    <ellipse cx="160" cy="171" rx="22" ry="4" fill="#FFFFFF" stroke="#D2B7B1"
-                                             stroke-width="2"/>
-                                    <path d="M148 169l12-12 12 12z" fill="#B85D3B"/>
-                                </svg>
-                            </div>
+                            <img
+                                src="{{ asset('pexels-mikhail-nilov-8307717.jpg') }}"
+                                alt=""
+                                class="h-auto w-full max-w-sm object-contain"
+                            >
 
                             <p class="font-serif italic text-center text-sm font-semibold text-navy">
                                 Zondagnamiddag bij oma &amp; opa • Oktober 2026
@@ -524,6 +424,7 @@
 
                 </div>
             </div>
+
 
         </div>
     </section>
@@ -567,14 +468,6 @@
                             zoekt voor een verjaardag of zelf graag zo'n boek zou ontvangen: we horen het graag van
                             je!
                         </p>
-                    </div>
-
-                    <div class="pt-4">
-                        <a href="https://forms.gle/momentje-enquete"
-                           class="w-full inline-flex items-center justify-center gap-2 bg-navy hover:bg-[#1a273b] text-white py-4 px-6 rounded-2xl font-bold text-lg text-center shadow-md transition-all hover:shadow-lg">
-                            <span>Vertel ons wat bij jouw familie past</span>
-                            <span>➔</span>
-                        </a>
                     </div>
                 </div>
 
@@ -883,17 +776,6 @@
                             ></div>
 
                             <div class="relative space-y-4">
-                                <div
-                                    class="mx-auto flex h-12 w-12 items-center
-                                       justify-center rounded-full
-                                       border border-white/40 text-white"
-                                    aria-hidden="true"
-                                >
-                                    <flux:icon
-                                        name="sparkles"
-                                        class="size-6 !text-current"
-                                    />
-                                </div>
 
                                 <div class="space-y-1">
                                     <h3
@@ -929,30 +811,6 @@
                                 </button>
                             </div>
                         </div>
-                    </div>
-
-                    {{-- Email button underneath the box --}}
-                    <div
-                        class="mt-6 text-center transition-opacity duration-200"
-                        :class="showQuestion ? 'opacity-100' : 'invisible opacity-0'"
-                        :aria-hidden="!showQuestion"
-                    >
-                        <button
-                            type="button"
-                            @click="sendQuestion()"
-                            :disabled="!showQuestion"
-                            class="inline-flex items-center justify-center gap-2
-               rounded-xl border-2 border-navy bg-white
-               px-6 py-3 text-sm font-bold text-navy
-               transition-colors hover:bg-navy hover:text-white"
-                        >
-                            <flux:icon
-                                name="envelope"
-                                class="size-5 !text-current"
-                            />
-
-                            Stuur deze vraag via mail
-                        </button>
                     </div>
                 </div>
             </div>
