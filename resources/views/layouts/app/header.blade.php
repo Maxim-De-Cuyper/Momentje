@@ -34,11 +34,8 @@
                gap-3 px-4 sm:px-6 lg:px-8"
     >
         {{-- Logo --}}
-        <a
-            href="{{ route('home') }}"
-            wire:navigate
-            aria-label="Momentje: naar de homepage"
-            class="group flex min-w-0 items-center gap-3"
+        <div
+            class="group flex min-w-0 items-center gap-2"
         >
             {{-- Logo image --}}
             <div
@@ -57,20 +54,13 @@
             <div class="flex min-w-0 flex-col">
         <span
             class="font-serif text-xl font-bold leading-tight tracking-tight
-                   text-navy transition-colors group-hover:text-terracotta
+                   text-navy transition-colors
                    sm:text-2xl"
         >
             Momentje
         </span>
-
-                <span
-                    class="hidden text-[10px] font-bold uppercase tracking-wider
-                   text-earth sm:block"
-                >
-            Warme familieherinneringen
-        </span>
             </div>
-        </a>
+        </div>
 
         {{-- Desktop navigation --}}
         <nav
@@ -106,12 +96,6 @@
                 Inspiratie
             </a>
 
-            <a
-                href="#verhalen"
-                class="transition-colors hover:text-terracotta"
-            >
-                Verhalen
-            </a>
         </nav>
 
         {{-- Desktop button --}}
@@ -179,16 +163,7 @@
                     >
                         Inspiratie
                     </flux:menu.item>
-
-                    <flux:menu.item
-                        href="#verhalen"
-                        class="!text-navy
-           hover:!bg-blush/40
-           focus:!bg-blush/40 focus:!text-navy
-           active:!bg-blush active:!text-navy"
-                    >
-                        Verhalen
-                    </flux:menu.item>
+                    
 
                     <flux:menu.item
                         href="#aanmelden"

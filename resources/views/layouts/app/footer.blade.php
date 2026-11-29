@@ -58,15 +58,11 @@
                 class="flex flex-wrap items-center justify-center gap-x-5
                        gap-y-3 text-xs font-bold text-white sm:justify-end"
             >
-                <a href="#over" class="transition-colors hover:text-blush">
-                    Over ons
-                </a>
-
                 <a
-                    href="#hoe-het-werkt"
+                    href="#zo-werkt-momentje"
                     class="transition-colors hover:text-blush"
                 >
-                    Hoe het werkt
+                    Hoe werkt Momentje
                 </a>
 
                 <a href="#enquete" class="transition-colors hover:text-blush">

@@ -39,7 +39,7 @@
            motion-reduce:transition-none sm:w-[55%] lg:w-[29%]"
 >
     <flux:card
-        class="flex h-full flex-col justify-between gap-4 !rounded-2xl
+        class="flex h-[15rem] flex-col justify-between gap-4 !rounded-2xl
                !border-2 !bg-white !p-5 transition-shadow"
         ::class="offset === 0
             ? '!border-terracotta shadow-xl'

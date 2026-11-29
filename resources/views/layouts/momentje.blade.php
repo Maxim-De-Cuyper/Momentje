@@ -4,6 +4,28 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Momentje — Samen warme momenten beleven én bewaren</title>
+
+    <!-- Dark mode -->
+    <link rel="icon" href="/favicon.ico"
+          sizes="any"
+          media="(prefers-color-scheme: dark)">
+
+    <link rel="icon" href="/favicon.svg"
+          type="image/svg+xml"
+          media="(prefers-color-scheme: dark)">
+
+    <!-- Light mode -->
+    <link rel="icon" href="/faviconLight.ico"
+          sizes="any"
+          media="(prefers-color-scheme: light)">
+
+    <link rel="icon" href="/faviconLight.svg"
+          type="image/svg+xml"
+          media="(prefers-color-scheme: light)">
+
+    <!-- Icon used when adding the site to an Apple device's home screen -->
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+
     <!-- Google Fonts: Lora & Plus Jakarta Sans -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>

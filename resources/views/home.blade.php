@@ -85,7 +85,7 @@
                         wat jullie beleven in een filmpje of een boek.
                     </p>
 
-                    
+
                 </div>
 
                 <!-- Illustration -->
@@ -107,11 +107,11 @@
 
     <!-- HOE WERKT MOMENTJE? SECTION (#hoe-het-werkt) - Soft Warm Cream Background with Warm Story Card -->
     <section id="hoe-het-werkt" class="py-16 md:py-24 bg-cream border-b border-blush/40">
-        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-3 gap-4">
 
-            <!-- High-Contrast Centered White Card -->
+            <!-- Main card -->
             <div
-                class="bg-white border-2 border-navy/20 rounded-3xl p-5 sm:p-12 shadow-sm max-w-3xl mx-auto text-left space-y-5 text-black text-lg leading-relaxed">
+                class="md:col-span-2 bg-white border-2 border-navy/20 rounded-3xl p-5 sm:p-12 shadow-sm text-left space-y-5 text-black text-lg leading-relaxed">
                 <h2 class="font-serif text-3xl md:text-4xl font-bold text-navy">
                     Heb je een <span class="text-terracotta">momentje</span>?
                 </h2>
@@ -137,49 +137,71 @@
                 <ul class="list-disc pl-6 space-y-2 text-black">
                     <li>gesprekjes in een tekst vatten,</li>
                     <li>die fijne uitstap op foto of video vastleggen,</li>
-                    <li>dat wafelrecept van de bomma mooi vormgeven</li>
-                    <li>... en zoveel meer.</li>
+                    <li>dat wafelrecept van de bomma mooi vormgeven,</li>
+                    <li>en zoveel meer...</li>
                 </ul>
 
                 <p>
-                    Momentje verzamelt jullie gelukjes<br>
-                    en tovert ze om tot een prachtig filmpje.<br>
-                    Of tot een mooi boek. Om te koesteren.
+                    Momentje tovert jullie gelukjes <br>
+                    om tot een prachtig filmpje <br>
+                    of verzamelt ze in een mooi boek. <br>
+                    Om te koesteren.
                 </p>
 
-                <p class="font-serif font-bold text-xl md:text-2xl text-terracotta pt-2">
-                    Momentjes met een strikje errond.
+                <p class="font-serif text-xl font-bold md:text-2xl text-navy pt-2">
+                    Momentjes met een <span class="font-black text-terracotta">strikje rond</span>.
                 </p>
             </div>
 
-        </div>
-    </section>
+            <!-- Right-hand cards -->
+            <div class="grid grid-cols-1 gap-4 md:grid-rows-2">
 
-    <!-- GOOGLE ENQUÊTE SECTION (#enquete) - Pure White Background -->
-    <section id="enquete" class="py-16 md:py-24 bg-white border-b border-slate-200">
-        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="bg-white border-2 border-navy rounded-3xl p-5 sm:p-12 shadow-lg text-center space-y-6">
+                <!-- Quote -->
+                <div class="bg-white border-2 border-navy/20 rounded-3xl p-5 sm:p-12 shadow-sm flex flex-col">
+                    <h3 class="font-serif text-3xl md:text-4xl font-bold text-navy">
+                        Er is maar weinig nodig om gelukkig te kunnen
+                        <span class="text-terracotta">leven</span>.
+                    </h3>
 
-                <h2 class="font-serif text-3xl md:text-4xl font-bold text-navy">
-                    Welke leuke <span class="text-terracotta">momentjes</span> wil jij beleven?
-                </h2>
+                    <div class="flex items-center gap-2 italic mt-auto pt-6">
+                        <span class="h-10 w-1 rounded-full bg-terracotta"></span>
 
-                <p class="text-lg text-black max-w-2xl mx-auto leading-relaxed">
-                    Vertel het ons!
-                </p>
+                        <div>
+                            <p class="font-serif text-sm font-bold text-navy">
+                                Marcus Aurelius
+                            </p>
+                            <p class="text-xs text-navy/80">
+                                Romeins keizer · 121–180
+                            </p>
+                        </div>
+                    </div>
+                </div>
 
-                <div class="pt-4">
-                    <a target="_blank"
-                       href="https://docs.google.com/forms/d/e/1FAIpQLSflgutX3mfpjDEMjsIbI8GvCd1Gg6RYnjKs344kQETwUSo9Lg/viewform"
-                       rel="noopener noreferrer"
-                       class="inline-flex items-center justify-center gap-3 bg-terracotta hover:bg-[#a04e30] text-white py-4 px-5 sm:px-10 rounded-2xl font-bold text-base sm:text-xl shadow-md transition-all hover:shadow-lg">
-                        Naar de enquête
-                        <span>➔</span>
-                    </a>
+                <!-- Survey -->
+                <div class="bg-white border-2 border-navy/20 rounded-3xl p-5 sm:p-12 shadow-sm flex flex-col">
+                    <h2 class="font-serif text-3xl md:text-4xl font-bold text-navy">
+                        Welke leuke <span class="text-terracotta">momentjes</span> wil jij beleven?
+                    </h2>
+
+                    <p class="text-lg text-black leading-relaxed mt-6">
+                        Vertel het ons!
+                    </p>
+
+                    <div class="mt-6">
+                        <a
+                            href="https://docs.google.com/forms/d/e/1FAIpQLSflgutX3mfpjDEMjsIbI8GvCd1Gg6RYnjKs344kQETwUSo9Lg/viewform"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="inline-flex w-full items-center justify-center rounded-xl bg-terracotta px-5 py-2.5 text-center text-sm font-bold text-white transition-colors hover:bg-[#a04e30]"
+                        >
+                            Vul de enquête in (2 min)
+                        </a>
+                    </div>
                 </div>
             </div>
         </div>
     </section>
+
 
     <!-- ZO WERKT MOMENTJE SECTION (#zo-werkt-momentje) - Soft Warm Cream Background -->
     <section id="zo-werkt-momentje" class="py-16 md:py-24 bg-cream border-b border-blush/40">
@@ -187,11 +209,6 @@
 
             <!-- Section header -->
             <div class="text-center space-y-3">
-            <span
-                class="text-xs font-extrabold uppercase tracking-widest text-earth bg-white px-4 py-1.5 rounded-full border border-blush inline-block"
-            >
-                Stap voor stap
-            </span>
 
                 <h2 class="font-serif text-3xl md:text-4xl font-bold text-navy">
                     Zo werkt <span class="text-terracotta">Momentje</span>
@@ -351,7 +368,7 @@
                 <div
                     class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b-2 border-slate-200 pb-4">
                     <h3 class="font-serif font-bold text-xl sm:text-2xl text-navy">
-                        Voorbeeld van een pagina uit het boek: foto + quote
+                        Voorbeeld uit het <span class="text-terracotta">Momentjes-boek</span>
                     </h3>
 
                     <span
@@ -385,11 +402,6 @@
                     <!-- Quote and story -->
                     <div class="md:col-span-7 space-y-4">
 
-                    <span
-                        class="inline-block text-xs font-extrabold uppercase tracking-wider text-earth bg-white px-3 py-1 rounded-full border border-blush"
-                    >
-                        🎵 Muziek &amp; Herinneringen
-                    </span>
 
                         <h4 class="font-serif font-bold text-navy text-xl sm:text-2xl">
                             Welk liedje brengt je 20 jaar terug in de tijd?
@@ -423,10 +435,6 @@
                 <div
                     class="md:col-span-6 bg-cream border-2 border-blush rounded-3xl p-5 sm:p-8 shadow-sm flex flex-col justify-between space-y-6">
                     <div class="space-y-4">
-                            <span
-                                class="text-xs font-extrabold uppercase tracking-widest text-earth bg-white px-3.5 py-1 rounded-full border border-blush inline-block">
-                                Deel jouw herinnering
-                            </span>
                         <h2 class="font-serif font-bold text-2xl md:text-3xl text-navy">
                             Het mooiste <span class="text-terracotta">cadeau</span>
                         </h2>
@@ -440,10 +448,6 @@
                 <div
                     class="md:col-span-6 bg-white border-2 border-navy rounded-3xl p-5 sm:p-8 shadow-sm flex flex-col justify-between space-y-6">
                     <div class="space-y-4">
-                            <span
-                                class="text-xs font-extrabold uppercase tracking-widest text-earth bg-cream px-3.5 py-1 rounded-full border border-blush inline-block">
-                                Jouw voorkeur
-                            </span>
                         <h2 class="font-serif font-bold text-2xl md:text-3xl text-navy leading-snug">
                             Zou je <span class="text-terracotta">Momentje</span> zelf gebruiken, cadeau geven of
                             graag krijgen?
@@ -479,8 +483,7 @@
                     class="font-serif text-3xl font-bold leading-snug
                        text-navy md:text-4xl"
                 >
-                    Wanneer was de laatste keer dat je even tijd nam om samen
-                    te zijn met je ouders en familie?
+                    Wanneer nam je voor het laatst even tijd om samen te zijn met je familie?
                 </h2>
 
                 <div class="space-y-3 font-medium text-black">
@@ -530,12 +533,6 @@
                        sm:flex-row sm:items-end sm:justify-between"
                 >
                     <div>
-                    <span
-                        class="text-xs font-extrabold uppercase
-                               tracking-widest text-earth"
-                    >
-                        Samen op pad &amp; bezig zijn (voorbeelden)
-                    </span>
 
                         <h3 class="mt-1 font-serif text-2xl font-bold text-navy md:text-3xl">
                             Ik wil iets
@@ -543,7 +540,7 @@
                         </h3>
 
                         <p class="mt-2 text-sm font-bold text-black">
-                            Kies een activiteit en stuur het idee naar jezelf.
+                            Voorbeelden doe-momentjes
                         </p>
                     </div>
 
@@ -552,8 +549,8 @@
 
                 {{-- Activiteitenkaarten --}}
                 <div
-                    class="relative mx-auto h-[440px] w-full max-w-6xl
-                       overflow-hidden sm:h-[440px]"
+                    class="relative mx-auto h-[260px] max-w-6xl
+                       overflow-hidden sm:h-[260px]"
                 >
                     @foreach ($activities as $index => $activity)
                         <div
@@ -636,17 +633,10 @@
         id="verhalen"
         class="border-b border-slate-200 bg-white py-16 md:py-24"
     >
-        <div class="mx-auto max-w-6xl space-y-10 px-4 sm:px-6 lg:px-8">
+        <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
 
             {{-- Title --}}
             <div class="space-y-3 text-center">
-            <span
-                class="inline-block rounded-full border border-blush bg-cream
-                       px-4 py-1.5 text-xs font-extrabold uppercase
-                       tracking-widest text-earth"
-            >
-                Gespreksstarters (voorbeelden)
-            </span>
 
                 <h2 class="font-serif text-3xl font-bold text-navy md:text-4xl">
                     Ik wil een verhaal
@@ -656,7 +646,9 @@
                 <p class="mx-auto max-w-xl text-base text-black md:text-lg">
                     Trek een vraag uit de doos en ontdek een nieuw verhaal.
                 </p>
+                Voorbeeld vragen
             </div>
+
 
             {{-- Story box --}}
             <div

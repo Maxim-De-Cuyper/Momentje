@@ -6,12 +6,25 @@
 
     <title>{{ __('Welcome') }} - {{ config('app.name', 'Laravel') }}</title>
 
-    <link rel="icon" href="/favicon.ico" media="(prefers-color-scheme: dark)" sizes="any">
-    <link rel="icon" href="/favicon.svg" media="(prefers-color-scheme: dark)" type="image/svg+xml">
-    <link rel="apple-touch-icon" media="(prefers-color-scheme: dark)" href="/apple-touch-icon.png">
+    <!-- Dark mode -->
+    <link rel="icon" href="/favicon.ico"
+          sizes="any"
+          media="(prefers-color-scheme: dark)">
 
-    <link rel="icon" href="/favicon.ico" sizes="any">
-    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="/favicon.svg"
+          type="image/svg+xml"
+          media="(prefers-color-scheme: dark)">
+
+    <!-- Light mode -->
+    <link rel="icon" href="/faviconLight.ico"
+          sizes="any"
+          media="(prefers-color-scheme: light)">
+
+    <link rel="icon" href="/faviconLight.svg"
+          type="image/svg+xml"
+          media="(prefers-color-scheme: light)">
+
+    <!-- Icon used when adding the site to an Apple device's home screen -->
     <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 
     @fonts
