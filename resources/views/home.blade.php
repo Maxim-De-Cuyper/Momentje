@@ -579,11 +579,11 @@
                             @click="previous()"
                             aria-label="Vorige activiteit"
                             class="flex h-11 w-11 items-center justify-center
-                   rounded-full border-2 border-navy bg-white
-                   text-xl font-bold text-navy transition-colors
-                   hover:bg-navy hover:text-white"
+           rounded-full border-2 border-navy bg-white
+           text-navy transition-colors
+           hover:bg-navy hover:text-white"
                         >
-                            <span aria-hidden="true">←</span>
+                            <flux:icon.arrow-left class="size-5" aria-hidden="true"/>
                         </button>
 
                         <span
@@ -597,11 +597,11 @@
                             @click="next()"
                             aria-label="Volgende activiteit"
                             class="flex h-11 w-11 items-center justify-center
-                   rounded-full border-2 border-navy bg-white
-                   text-xl font-bold text-navy transition-colors
-                   hover:bg-navy hover:text-white"
+           rounded-full border-2 border-navy bg-white
+           text-navy transition-colors
+           hover:bg-navy hover:text-white"
                         >
-                            <span aria-hidden="true">→</span>
+                            <flux:icon.arrow-right class="size-5" aria-hidden="true"/>
                         </button>
 
                     </div>
