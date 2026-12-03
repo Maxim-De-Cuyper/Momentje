@@ -91,7 +91,7 @@
                 <!-- Illustration -->
                 <div class="lg:col-span-5">
                     <div
-                        class="flex min-h-64 items-center justify-center overflow-hidden rounded-[2rem] bg-[#f5f2ee] p-8 sm:min-h-80 sm:p-12"
+                        class="flex min-h-64 items-center justify-center overflow-hidden rounded-[2rem] bg-cream p-8 sm:min-h-80 sm:p-12"
                     >
                         <img
                             src="{{ asset('lemniscaat_-_Momentje_blauw.svg') }}"
@@ -248,7 +248,7 @@
                             </p>
 
                             <h3 class="font-serif text-2xl font-bold leading-tight text-navy">
-                                Kies een gespreksonderwerp
+                                Kies een activiteit of gespreksonderwerp
                             </h3>
 
                             <p class="mt-4 text-base leading-relaxed text-navy/70">
@@ -648,7 +648,7 @@
                 <p class="mx-auto max-w-xl text-base text-black md:text-lg">
                     Trek een vraag uit de doos en ontdek een nieuw verhaal.
                 </p>
-                Voorbeeld vragen
+                Voorbeeldvragen
             </div>
 
 
@@ -786,6 +786,211 @@
                         </div>
                     </div>
                 </div>
+            </div>
+        </div>
+    </section>
+
+    <section
+        id="betaal"
+        class="border-b border-slate-200 bg-white py-16 md:py-24"
+    >
+        <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+
+            {{-- Section heading --}}
+            <div class="mx-auto max-w-2xl text-center">
+
+
+                <h2 class="mt-4 font-serif text-3xl font-bold text-navy md:text-4xl">
+                    Kies wat past bij jullie
+                    <span class="text-terracotta">momenten</span>
+                </h2>
+
+                <p class="mt-4 text-base leading-relaxed text-navy/80 md:text-lg">
+                    Kies hoe je betaalt en ontdek wat er allemaal bij Momentje inbegrepen is.
+                </p>
+            </div>
+
+            {{-- Subscription card --}}
+            <div
+                class="mt-10 overflow-hidden rounded-3xl border-2 border-navy
+                   bg-white shadow-sm md:mt-12"
+            >
+                {{-- Subscription introduction --}}
+                <div class="border-b border-blush/60 p-6 sm:p-8 lg:p-10">
+                    <div class="flex flex-col gap-6 md:flex-row md:items-center md:justify-between">
+                        <div class="max-w-xl space-y-3">
+                            <h3 class="font-serif text-2xl font-bold text-navy sm:text-3xl">
+                                Het Momentje-abonnement
+                            </h3>
+
+                            <p class="leading-relaxed text-navy/80">
+                                Met één abonnement heb je alles bij de hand om samen
+                                bijzondere momenten te beleven en te bewaren.
+                            </p>
+                        </div>
+
+                        <div class="flex flex-wrap gap-3">
+                        <span
+                            class="inline-flex items-center gap-2
+                                   p-2 text-sm font-bold text-navy"
+                        >
+                            <flux:icon
+                                name="calendar"
+                                class="size-4 text-terracotta"
+                            />
+                            Per maand
+                        </span>
+
+                            <span
+                                class="inline-flex items-center gap-2
+                                   p-2 text-sm font-bold text-navy"
+                            >
+                            <flux:icon
+                                name="calendar-days"
+                                class="size-4 text-terracotta"
+                            />
+                            Per jaar
+                        </span>
+                        </div>
+                    </div>
+                </div>
+
+                {{-- Included features --}}
+                <div class="p-6 sm:p-8 lg:p-10">
+                    <p class="text-sm font-bold uppercase tracking-wider text-earth">
+                        Inbegrepen in je abonnement
+                    </p>
+
+                    <div class="mt-6 grid gap-6 sm:grid-cols-3">
+                        <div class="flex items-start gap-4">
+                            <div
+                                class="flex size-11 shrink-0 items-center justify-center
+                                   rounded-2xl bg-cream text-terracotta"
+                            >
+                                <flux:icon name="chat-bubble-left-right" class="size-6"/>
+                            </div>
+
+                            <div>
+                                <h4 class="font-bold text-navy">
+                                    Ideeën om te delen
+                                </h4>
+
+                                <p class="mt-1 text-sm leading-relaxed text-navy/75">
+                                    Gespreksvragen en activiteiten om samen van te genieten.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-4">
+                            <div
+                                class="flex size-11 shrink-0 items-center justify-center
+                                   rounded-2xl bg-cream text-terracotta"
+                            >
+                                <flux:icon name="heart" class="size-6"/>
+                            </div>
+
+                            <div>
+                                <h4 class="font-bold text-navy">
+                                    Momenten bewaren
+                                </h4>
+
+                                <p class="mt-1 text-sm leading-relaxed text-navy/75">
+                                    Bewaar jullie bijzondere momenten op één plek.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-4">
+                            <div
+                                class="flex size-11 shrink-0 items-center justify-center
+                                   rounded-2xl bg-cream text-terracotta"
+                            >
+                                <flux:icon name="book-open" class="size-6"/>
+                            </div>
+
+                            <div>
+                                <h4 class="font-bold text-navy">
+                                    Een digitaal boek
+                                </h4>
+
+                                <p class="mt-1 text-sm leading-relaxed text-navy/75">
+                                    Bekijk jullie herinneringen samen in een digitaal boek.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            {{-- Optional extras --}}
+            <div class="mt-8">
+                <div class="flex flex-col gap-2 sm:flex-row sm:items-end sm:justify-between">
+                    <div>
+                        <h3 class="font-serif text-2xl font-bold text-navy">
+                            Maak het nog <span class="text-terracotta">persoonlijker</span>
+                        </h3>
+
+                        <p class="mt-2 text-sm leading-relaxed text-navy/80 sm:text-base">
+                            Kies zelf of je een extra herinnering wilt aankopen.
+                        </p>
+                    </div>
+
+                    <span class="text-sm font-semibold text-earth">
+                    Optioneel • apart te betalen
+                </span>
+                </div>
+
+                <div class="mt-5 grid gap-4 sm:grid-cols-2">
+                    {{-- Video --}}
+                    <div
+                        class="flex items-start gap-4 rounded-2xl border border-blush
+                           bg-white p-5 shadow-sm sm:p-6"
+                    >
+                        <div
+                            class="flex size-12 shrink-0 items-center justify-center
+                               rounded-2xl bg-cream text-terracotta"
+                        >
+                            <flux:icon name="film" class="size-6"/>
+                        </div>
+
+                        <div>
+                            <h4 class="font-serif text-xl font-bold text-navy">
+                                Videomontage
+                            </h4>
+
+                            <p class="mt-1 text-sm leading-relaxed text-navy/75">
+                                Beleef jullie bijzondere momenten opnieuw in een persoonlijke video.
+                            </p>
+                        </div>
+                    </div>
+
+                    {{-- Physical book --}}
+                    <div
+                        class="flex items-start gap-4 rounded-2xl border border-blush
+                           bg-white p-5 shadow-sm sm:p-6"
+                    >
+                        <div
+                            class="flex size-12 shrink-0 items-center justify-center
+                               rounded-2xl bg-cream text-terracotta"
+                        >
+                            <flux:icon name="book-open" class="size-6"/>
+                        </div>
+
+                        <div>
+                            <h4 class="font-serif text-xl font-bold text-navy">
+                                Fysiek boek
+                            </h4>
+
+                            <p class="mt-1 text-sm leading-relaxed text-navy/75">
+                                Houd jullie verhalen vast in een boek om samen door te bladeren.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <p class="mt-4 text-sm text-navy/70">
+                    De videomontage en het fysieke boek zijn niet inbegrepen in het abonnement.
+                </p>
             </div>
         </div>
     </section>

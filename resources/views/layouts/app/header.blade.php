@@ -76,13 +76,6 @@
             </a>
 
             <a
-                href="#enquete"
-                class="transition-colors hover:text-terracotta"
-            >
-                Enquête
-            </a>
-
-            <a
                 href="#zo-werkt-momentje"
                 class="transition-colors hover:text-terracotta"
             >
@@ -94,6 +87,12 @@
                 class="transition-colors hover:text-terracotta"
             >
                 Inspiratie
+            </a>
+            <a
+                href="#betaal"
+                class="transition-colors hover:text-terracotta"
+            >
+                Abonnementen
             </a>
 
         </nav>
@@ -113,6 +112,13 @@
 
         {{-- Mobile and tablet menu --}}
         <div class="shrink-0 xl:hidden">
+            <div class="item-start">
+                <flux:button variant="primary" class="!bg-terracotta justify-start
+                       hover:!bg-[#a04e30] text-white"
+                             href="https://docs.google.com/forms/d/e/1FAIpQLSflgutX3mfpjDEMjsIbI8GvCd1Gg6RYnjKs344kQETwUSo9Lg/viewform"
+                >Enquête
+                </flux:button>
+            </div>
             <flux:dropdown position="bottom" align="end">
                 <flux:button
                     icon="bars-3"
@@ -135,16 +141,6 @@
                     </flux:menu.item>
 
                     <flux:menu.item
-                        href="#enquete"
-                        class="!text-navy
-           hover:!bg-blush/40
-           focus:!bg-blush/40 focus:!text-navy
-           active:!bg-blush active:!text-navy"
-                    >
-                        Enquête
-                    </flux:menu.item>
-
-                    <flux:menu.item
                         href="#zo-werkt-momentje"
                         class="!text-navy
            hover:!bg-blush/40
@@ -163,14 +159,15 @@
                     >
                         Inspiratie
                     </flux:menu.item>
-                    
 
                     <flux:menu.item
-                        href="#aanmelden"
-                        class="!bg-terracotta !font-bold !text-white
-                       hover:!bg-[#a04e30]"
+                        href="#betaal"
+                        class="!text-navy
+                    hover:!bg-blush/40
+                    focus:!bg-blush/40 focus:!text-navy
+                    active:!bg-blush active:!text-navy"
                     >
-                        Blijf op de hoogte
+                        Abonnementen
                     </flux:menu.item>
                 </flux:menu>
             </flux:dropdown>

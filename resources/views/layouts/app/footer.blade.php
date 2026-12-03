@@ -4,14 +4,14 @@
         {{-- Logo and team information --}}
         <div
             class="flex flex-col items-center justify-between gap-6
-                   text-center md:flex-row md:text-left"
+                   md:flex-row text-left"
         >
             {{-- Logo --}}
             <a href="#over" class="flex items-center gap-3">
                 <div
-                    class="flex h-11 w-11 shrink-0 items-center justify-center
-                           rounded-xl  font-serif text-xl
-                           font-bold text-white shadow-sm"
+                    class="flex h-11 shrink-0 items-center justify-center
+                           font-serif text-xl
+                           font-bold text-white"
                 >
                     <img
                         src="{{ asset('lemniscaat - Blauw.svg') }}"
@@ -66,7 +66,7 @@
         {{-- Copyright and links --}}
         <div
             class="flex flex-col items-center justify-between gap-5
-                   border-t border-white/10 pt-6 text-center
+                   border-t border-white/10 pt-6 text-center md:pr-12
                    sm:flex-row sm:text-left"
         >
             <p class="text-xs text-cream/70">

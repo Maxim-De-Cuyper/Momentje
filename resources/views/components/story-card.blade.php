@@ -15,12 +15,7 @@
     ></div>
 
     <div class="flex flex-col items-center gap-4">
-        <span
-            class="rounded-full px-3 py-1
-                   text-xs font-bold uppercase tracking-widest text-earth self-start mb-4"
-        >
-            Een vraag voor jullie
-        </span>
+        
 
         @if ($dynamic)
             <p
